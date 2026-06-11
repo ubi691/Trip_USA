@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta name="description" content="US Business Trip 15-24 giugno 2026 - A Zeta Gomma - Ubaldo Torricelli">
+<meta name="theme-color" content="#D61F26">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="US Trip 2026">
+<title>US Trip · 15–24 giugno 2026 · A Zeta Gomma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red-primary: #D61F26;
+    --red-dark:    #B01920;
+    --red-accent:  #E84147;
+    --grey-dark:   #2D2D2D;
+    --grey-footer: #555555;
+    --grey-light:  #CCCCCC;
+    --grey-card:   #F4F4F4;
+    --grey-line:   #E5E5E5;
+    --white:       #FFFFFF;
+    --black:       #111111;
+    --ok:    #2E7D32;
+    --warn:  #E65100;
+    --info:  #1565C0;
+    --font-display: 'Barlow Condensed', sans-serif;
+    --font-body:    'Barlow', sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body); font-weight: 400;
+    background: var(--white); color: var(--black);
+    line-height: 1.5; font-size: 15px; padding-bottom: 60px;
+  }
+  .hero {
+    background: var(--red-primary); padding: 44px 26px 36px;
+    position: relative; overflow: hidden; color: var(--white);
+  }
+  .hero::before {
+    content: ''; position: absolute; right: -80px; top: -80px;
+    width: 280px; height: 280px; border-radius: 50%;
+    border: 48px solid rgba(255,255,255,0.08); pointer-events: none;
+  }
+  .hero::after {
+    content: ''; position: absolute; right: 60px; top: 40px;
+    width: 140px; height: 140px; border-radius: 50%;
+    border: 28px solid rgba(255,255,255,0.06); pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+  .hero-eyebrow {
+    font-family: var(--font-body); font-weight: 500; font-size: 0.72rem;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: rgba(255,255,255,0.85); margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: var(--font-display); font-weight: 900; font-size: 3rem;
+    line-height: 0.92; text-transform: uppercase;
+    letter-spacing: 0.005em; color: var(--white);
+  }
+  .hero h1 .year { display: block; font-size: 1.4rem; font-weight: 700; opacity: 0.85; margin-top: 8px; }
+  .hero p {
+    font-family: var(--font-body); font-weight: 400; font-size: 0.92rem;
+    margin-top: 16px; color: rgba(255,255,255,0.92);
+    max-width: 460px; line-height: 1.55;
+  }
+  .hero-rule { width: 56px; height: 4px; background: var(--white); margin-top: 20px; }
+  .nav-strip {
+    background: var(--grey-dark); padding: 10px 14px;
+    overflow-x: auto; white-space: nowrap; position: sticky; top: 0; z-index: 50;
+    -webkit-overflow-scrolling: touch; border-bottom: 3px solid var(--red-primary);
+  }
+  .nav-strip::-webkit-scrollbar { height: 3px; }
+  .nav-strip::-webkit-scrollbar-thumb { background: var(--red-primary); }
+  .nav-strip a {
+    display: inline-block; padding: 7px 12px; margin-right: 5px;
+    font-family: var(--font-display); font-weight: 600; font-size: 0.82rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: rgba(255,255,255,0.7); text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.15); border-radius: 2px; transition: all 0.15s;
+  }
+  .nav-strip a.active, .nav-strip a:active { background: var(--red-primary); color: var(--white); border-color: var(--red-primary); }
+  .container { max-width: 720px; margin: 0 auto; padding: 22px 16px; }
+  .section-title {
+    font-family: var(--font-display); font-weight: 800; font-size: 1.5rem;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--black);
+    margin: 32px 0 14px; padding-left: 14px;
+    border-left: 4px solid var(--red-primary); line-height: 1.05;
+  }
+  .section-title .sub {
+    display: block; font-family: var(--font-body); font-weight: 400; font-size: 0.72rem;
+    color: var(--grey-footer); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 4px;
+  }
+  .alert {
+    padding: 14px 16px; margin: 10px 0; font-size: 0.88rem;
+    background: var(--grey-card); border-left: 4px solid var(--grey-footer); line-height: 1.5;
+  }
+  .alert b {
+    display: block; font-family: var(--font-display); font-weight: 700; font-size: 0.92rem;
+    text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 5px; color: var(--black);
+  }
+  .alert-danger { border-left-color: var(--red-primary); background: #FBEAEB; }
+  .alert-danger b { color: var(--red-dark); }
+  .alert-warn { border-left-color: var(--warn); background: #FFF8E1; }
+  .alert-warn b { color: var(--warn); }
+  .alert-info { border-left-color: var(--info); background: #E1F5FE; }
+  .alert-info b { color: var(--info); }
+  .alert-ok { border-left-color: var(--ok); background: #E8F5E9; }
+  .alert-ok b { color: var(--ok); }
+  .day { background: var(--white); border: 1px solid var(--grey-line); margin-bottom: 18px; overflow: hidden; }
+  .day-header {
+    background: var(--grey-dark); color: var(--white); padding: 18px 18px 16px;
+    display: flex; align-items: center; gap: 16px; position: relative;
+  }
+  .day-header::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0;
+    height: 3px; background: var(--red-primary);
+  }
+  .day-num {
+    font-family: var(--font-display); font-weight: 900; font-size: 3rem;
+    line-height: 0.9; color: var(--red-primary); min-width: 64px;
+  }
+  .day-info { flex: 1; }
+  .day-info .dow {
+    font-family: var(--font-body); font-weight: 500; font-size: 0.72rem;
+    letter-spacing: 0.2em; color: var(--grey-light); text-transform: uppercase; margin-bottom: 2px;
+  }
+  .day-info .date {
+    font-family: var(--font-display); font-weight: 700; font-size: 1.3rem;
+    text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.05;
+  }
+  .day-tag {
+    font-family: var(--font-display); font-weight: 700; font-size: 0.7rem;
+    background: var(--red-primary); padding: 4px 8px;
+    text-transform: uppercase; letter-spacing: 0.08em; color: var(--white);
+  }
+  .timeline { padding: 0; }
+  .item {
+    display: flex; gap: 14px; padding: 15px 18px;
+    border-bottom: 1px solid var(--grey-line); background: var(--white);
+  }
+  .item:last-child { border-bottom: none; }
+  .item-time {
+    flex-shrink: 0; width: 62px; font-family: var(--font-display);
+    font-weight: 700; font-size: 1.05rem; color: var(--grey-dark); line-height: 1.15;
+  }
+  .item-time small {
+    display: block; font-family: var(--font-body); font-weight: 500; font-size: 0.62rem;
+    letter-spacing: 0.12em; color: var(--grey-footer); margin-top: 3px; text-transform: uppercase;
+  }
+  .item-icon {
+    flex-shrink: 0; width: 30px; height: 30px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.95rem; background: var(--grey-card); color: var(--grey-dark);
+    border: 1px solid var(--grey-line); font-weight: 700;
+  }
+  .item-icon.flight  { background: var(--white); color: var(--red-primary); border-color: var(--red-primary); }
+  .item-icon.hotel   { background: var(--grey-card); color: var(--grey-dark); border-color: var(--grey-line); }
+  .item-icon.meet    { background: var(--red-primary); color: var(--white); border-color: var(--red-primary); }
+  .item-icon.car     { background: var(--grey-dark); color: var(--white); border-color: var(--grey-dark); }
+  .item-icon.free    { background: var(--white); color: var(--grey-footer); border-color: var(--grey-line); }
+  .item-icon.cancel  { background: var(--white); color: var(--grey-light); border-color: var(--grey-light); }
+  .item-body { flex: 1; min-width: 0; }
+  .item-title { font-family: var(--font-body); font-weight: 600; font-size: 1rem; color: var(--black); line-height: 1.3; }
+  .item-sub { font-family: var(--font-body); font-weight: 400; font-size: 0.84rem; color: var(--grey-footer); margin-top: 4px; line-height: 1.45; }
+  .item-meta { margin-top: 8px; font-size: 0.8rem; color: var(--grey-dark); line-height: 1.5; }
+  .item-meta strong { color: var(--black); font-weight: 600; }
+  .badge {
+    display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 0.68rem;
+    padding: 2px 7px; text-transform: uppercase; letter-spacing: 0.08em;
+    margin-left: 6px; vertical-align: middle;
+  }
+  .badge-conf   { background: var(--grey-card); color: var(--grey-dark); }
+  .badge-cancel { background: var(--grey-line); color: var(--grey-footer); text-decoration: line-through; }
+  .badge-tbc    { background: #FFF3E0; color: var(--warn); }
+  .badge-pri    { background: var(--red-primary); color: var(--white); }
+  .badge-bus    { background: var(--grey-dark); color: var(--white); }
+  .meet-details {
+    margin-top: 12px; padding: 14px 14px 12px;
+    background: var(--grey-card); border-left: 3px solid var(--red-primary); font-size: 0.86rem;
+  }
+  .meet-details .label {
+    font-family: var(--font-display); font-weight: 700; font-size: 0.7rem;
+    letter-spacing: 0.14em; color: var(--red-primary); text-transform: uppercase;
+    display: block; margin-bottom: 5px;
+  }
+  .meet-details .label + .label { margin-top: 10px; }
+  .meet-details a { color: var(--red-primary); text-decoration: none; font-weight: 500; }
+  .checklist { margin-top: 8px; padding-left: 0; list-style: none; }
+  .checklist li {
+    padding: 6px 0 6px 22px; position: relative; font-size: 0.85rem;
+    color: var(--black); line-height: 1.5; border-bottom: 1px dashed var(--grey-line);
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .checklist li::before {
+    content: '☐'; position: absolute; left: 0; top: 5px;
+    color: var(--red-primary); font-size: 1rem; font-weight: 700;
+  }
+  .checklist li.warn::before { content: '⚠'; color: var(--warn); }
+  .checklist li.info::before { content: 'ⓘ'; color: var(--info); }
+  .checklist li.star::before { content: '★'; color: var(--red-primary); }
+  .contact-card {
+    background: var(--white); border: 1px solid var(--grey-line);
+    padding: 14px 16px; margin-bottom: 12px; border-left: 3px solid var(--red-primary);
+  }
+  .contact-card .role {
+    font-family: var(--font-display); font-weight: 700; font-size: 0.7rem;
+    letter-spacing: 0.14em; color: var(--red-primary); text-transform: uppercase;
+  }
+  .contact-card .name { font-family: var(--font-body); font-weight: 700; font-size: 1.02rem; margin-top: 3px; color: var(--black); }
+  .contact-card .ref { font-size: 0.83rem; color: var(--grey-dark); margin-top: 6px; line-height: 1.55; }
+  .contact-card a { color: var(--red-primary); text-decoration: none; word-break: break-all; font-weight: 500; }
+  .contact-card.cancelled { border-left-color: var(--grey-light); background: var(--grey-card); }
+  .contact-card.cancelled .role { color: var(--grey-footer); }
+  .tech-list { background: var(--white); border: 1px solid var(--grey-line); margin-top: 14px; overflow: hidden; }
+  .tech-list .head { background: var(--grey-dark); color: var(--white); padding: 14px 16px 12px; border-bottom: 3px solid var(--red-primary); }
+  .tech-list .head .t1 { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .tech-list .head .t2 { font-family: var(--font-body); font-weight: 400; font-size: 0.74rem; color: var(--grey-light); margin-top: 4px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .tech-list ol { list-style: none; counter-reset: tech; }
+  .tech-list li {
+    counter-increment: tech; padding: 12px 16px 12px 50px; position: relative;
+    border-bottom: 1px solid var(--grey-line); font-size: 0.9rem; line-height: 1.5;
+  }
+  .tech-list li:last-child { border-bottom: none; }
+  .tech-list li::before {
+    content: counter(tech, decimal-leading-zero); position: absolute; left: 14px; top: 12px;
+    font-family: var(--font-display); font-weight: 900; color: var(--red-primary);
+    font-size: 1.05rem; letter-spacing: 0.02em;
+  }
+  .pretrip { background: var(--white); border: 1px solid var(--grey-line); border-top: 3px solid var(--red-primary); padding: 14px 18px 14px 30px; }
+  footer { background: var(--grey-footer); color: var(--white); padding: 22px 16px; text-align: center; margin-top: 36px; }
+  footer .f-title { font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  footer .f-sub { font-family: var(--font-body); font-weight: 400; font-size: 0.78rem; color: rgba(255,255,255,0.75); margin-top: 6px; letter-spacing: 0.04em; }
+  footer .f-meta { font-family: var(--font-body); font-weight: 400; font-size: 0.7rem; color: rgba(255,255,255,0.55); margin-top: 10px; letter-spacing: 0.06em; text-transform: uppercase; }
+  @media (max-width: 420px) {
+    .hero { padding: 36px 20px 30px; }
+    .hero h1 { font-size: 2.4rem; }
+    .day-num { font-size: 2.5rem; min-width: 54px; }
+    .item-time { width: 56px; font-size: 0.98rem; }
+    .item-title { font-size: 0.95rem; }
+    .section-title { font-size: 1.3rem; }
+  }
+  @media print {
+    .nav-strip { display: none; }
+    body { background: var(--white); }
+    .day { page-break-inside: avoid; border: 1px solid var(--grey-line); }
+    .hero::before, .hero::after { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">A Zeta Gomma · Business Travel</div>
+    <h1>
+      US Trip
+      <span class="year">15 — 24 Giugno 2026</span>
+    </h1>
+    <div class="hero-rule"></div>
+    <p>10 giorni · Tennessee + New York + Maine · 8 voli · 6 hotel · 5 meeting confermati · 1 cancellato</p>
+  </div>
+</header>
+
+<nav class="nav-strip" aria-label="Navigazione giorni">
+  <a href="#d15">Lun 15</a>
+  <a href="#d16">Mar 16</a>
+  <a href="#d17">Mer 17</a>
+  <a href="#d18">Gio 18</a>
+  <a href="#d19">Ven 19</a>
+  <a href="#d20">Sab 20</a>
+  <a href="#d21">Dom 21</a>
+  <a href="#d22">Lun 22</a>
+  <a href="#d23">Mar 23</a>
+  <a href="#d24">Mer 24</a>
+  <a href="#agilext">Agilext Q&amp;A</a>
+  <a href="#contatti">Contatti</a>
+</nav>
+
+<div class="container">
+
+<div class="alert alert-danger">
+  <b>Stonepeak · Visita Annullata</b>
+  Il 19/06 non possono ricevere visite: l'owner è in stabilimento dal 16 al 19. Comunicazione di Lea Buckingham (8/6) inoltrata da Giulio. Slot del 19 mattina libero per altri appuntamenti.
+</div>
+
+<div class="alert alert-warn">
+  <b>Certech USA · Orario Da Confermare</b>
+  Indirizzo confermato dal sito ufficiale (107 Hartmann Commerce Drive, Lebanon TN). Resta da concordare con Elena Venturelli l'orario dell'incontro del 16/06.
+</div>
+
+<!-- DAY 15 -->
+<div class="day" id="d15">
+  <div class="day-header">
+    <div class="day-num">15</div>
+    <div class="day-info">
+      <div class="dow">Lunedì</div>
+      <div class="date">Giugno · Partenza</div>
+    </div>
+    <span class="day-tag">Day 1</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">06:30<small>CEST</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">BLQ → FCO <span class="badge badge-conf">AZ 1312</span></div>
+        <div class="item-sub">ITA Airways · Bologna Marconi → Roma Fiumicino · Arrivo 07:30 · Terminal 1</div>
+        <div class="item-meta">Conferma <strong>YQAY8R</strong> · Layover FCO 2h00</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">09:30<small>CEST</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">FCO → JFK <span class="badge badge-bus">AZ 602 · BUSINESS</span></div>
+        <div class="item-sub">ITA Airways · Roma → New York JFK · Arrivo 13:15 EDT · Terminal 1</div>
+        <div class="item-meta">Conferma <strong>YQAY8R</strong> · Layover JFK 2h35</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">~14:00<small>EDT</small></div>
+      <div class="item-icon car">⚙</div>
+      <div class="item-body">
+        <div class="item-title">Ritiro auto Sixt</div>
+        <div class="item-sub">Sixt Rent a Car · Conferma <strong>9735178038</strong></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">15:50<small>EDT</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">JFK → BNA <span class="badge badge-conf">DL 4909</span></div>
+        <div class="item-sub">Delta · JFK → Nashville · Arrivo 17:47 CDT · Posto 06B</div>
+        <div class="item-meta">Conferma <strong>H7FAWT</strong></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">18:00<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · La Quinta Inn &amp; Suites Lebanon</div>
+        <div class="item-sub">140 Dixie Ave, Lebanon, TN 37090</div>
+        <div class="item-meta">Notti <strong>15 e 16 giugno</strong> (2 notti) · ~5 min da Certech USA</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 16 -->
+<div class="day" id="d16">
+  <div class="day-header">
+    <div class="day-num">16</div>
+    <div class="day-info">
+      <div class="dow">Martedì</div>
+      <div class="date">Certech USA</div>
+    </div>
+    <span class="day-tag">Day 2</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">TBD</div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Visita Certech USA <span class="badge badge-tbc">orario da confermare</span></div>
+        <div class="item-sub">Referente <strong>Elena Venturelli</strong> · <a href="mailto:elena.venturelli@certechusainc.com">elena.venturelli@certechusainc.com</a></div>
+
+        <div class="meet-details">
+          <span class="label">Indirizzo confermato</span>
+          <strong>Certech USA Inc.</strong><br>
+          107 Hartmann Commerce Drive, Lebanon, TN 37090<br>
+          Tel. <a href="tel:+16157844501">+1 615 784 4501</a> · <a href="https://certechusainc.com" target="_blank" rel="noopener">certechusainc.com</a><br>
+          <small style="color: var(--grey-footer)">~5 min in auto dal tuo hotel La Quinta · ~30 min da BNA</small>
+
+          <span class="label">Action item pre-partenza</span>
+          <ul class="checklist">
+            <li class="warn">Concordare orario dell'incontro con Elena</li>
+          </ul>
+
+          <span class="label">Contesto</span>
+          Dal 17/06 sarai con Giulio (GV Service): il 16 è dedicato solo a Certech. Hai auto a noleggio Sixt.
+          In corso da mesi il dossier <strong>Certech-LB Technology</strong> (Mirco Corbelli) con quotazione presse e listino nastri (versioni EU e Asia). Da discutere anche giunzione a freddo nastri 3 tele (rif. Florim).
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 17 -->
+<div class="day" id="d17">
+  <div class="day-header">
+    <div class="day-num">17</div>
+    <div class="day-info">
+      <div class="dow">Mercoledì</div>
+      <div class="date">Florim USA</div>
+    </div>
+    <span class="day-tag">Day 3</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">11:00<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-out · La Quinta Lebanon</div>
+        <div class="item-sub">140 Dixie Ave, Lebanon, TN 37090</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">15:00<small>CDT</small></div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Florim USA — AZG Presentation <span class="badge badge-pri">priorità alta</span></div>
+        <div class="item-sub">300 International Blvd, Clarksville TN 37040 · Organizzato da Giulio Valente</div>
+        <div class="meet-details">
+          <span class="label">Partecipanti Florim</span>
+          Giuseppe Iaco · Giuseppe Zio · Lorenzo Salati · Massimo Debbia
+          <span class="label">Con te</span>
+          Giulio Valente (GV Service)
+          <span class="label">Punti da affrontare</span>
+          <ul class="checklist">
+            <li class="warn">Problema cinghie gomma ai Forni <strong>H100-1700</strong>: hanno risolto? Cinghie strappate sono nostre o concorrenza?</li>
+            <li>Rulliere: aggiornamento passaggio gomma → <strong>PU + PAZ</strong> (causa alluminio bollente)</li>
+            <li class="star">Flex 360 Neroverdi: verificare avvio prova in rettifica (promessa da loro). Durata tipica lug-dic / dic-lug</li>
+            <li class="info">Vito Matarrese (Materie Prime): nastri 3 tele sotto estrattore si strappano. Proporre <strong>giunzione a freddo</strong> con Certech</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">~17:30<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · Fairfield by Marriott Dickson</div>
+        <div class="item-sub">147 Gum Branch Rd, Dickson, TN 37055</div>
+        <div class="item-meta">1 notte · Hotel prenotato da Paola Silva (GV Service)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 18 -->
+<div class="day" id="d18">
+  <div class="day-header">
+    <div class="day-num">18</div>
+    <div class="day-info">
+      <div class="dow">Giovedì</div>
+      <div class="date">Dal Tile + Landmark</div>
+    </div>
+    <span class="day-tag">Day 4</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">11:00<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-out · Fairfield Dickson</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">~AM</div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Dal Tile Dickson <span class="badge badge-tbc">da confermare con Giulio</span></div>
+        <div class="item-sub">Dickson, TN — non ancora in calendar, verifica con Giulio</div>
+        <div class="meet-details">
+          <span class="label">Punti da affrontare</span>
+          <ul class="checklist">
+            <li class="star">P4.0 sotto i capanni — molto apprezzata: approfondire interesse e tempistiche</li>
+            <li class="star">Kit guida rossa Low &amp; High — apprezzato: fare offerta</li>
+            <li class="info">Capire da chi comprano la <strong>sezione C in smalteria</strong> — informazione strategica, raccogliere con discrezione</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">16:00<small>CDT</small></div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Landmark Meeting <span class="badge badge-pri">5 punti</span></div>
+        <div class="item-sub">1427 N Main St, Mt. Pleasant, TN 38474 · LCUSA</div>
+        <div class="meet-details">
+          <span class="label">Partecipanti Landmark / LCUSA</span>
+          Sergio Costetti (<a href="mailto:s.costetti@lcusa.com">s.costetti@lcusa.com</a>) · Simone Cocchi · S. Spallanzani
+          <span class="label">Con te</span>
+          Giulio Valente
+          <span class="label">Punti da affrontare</span>
+          <ul class="checklist">
+            <li class="star">MEC Welder omaggio: a fronte grosso ordine cinghie → definire quantità minima, usare come leva commerciale</li>
+            <li class="star">P4.0 + dima pins: interesse confermato → preparare offerta</li>
+            <li>Cinghie in rettifica vendute ultima visita: come stanno andando?</li>
+            <li>Cinghie con riporto PU a spruzzo: vogliono provare → raccogliere specifiche</li>
+            <li class="info">Columbia Rubber &amp; Gasket monta i loro nastri (contenti) → opportunità <strong>Certech</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">~18:30<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · Candlewood Suites Cookeville</div>
+        <div class="item-sub">1161 S Jefferson Ave, Cookeville, TN 38506</div>
+        <div class="item-meta">1 notte · Vicino a Portobello (Baxter TN)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 19 -->
+<div class="day" id="d19">
+  <div class="day-header">
+    <div class="day-num">19</div>
+    <div class="day-info">
+      <div class="dow">Venerdì</div>
+      <div class="date">Portobello → Nashville</div>
+    </div>
+    <span class="day-tag">Day 5</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">10:00<small>CDT</small></div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Portobello Meeting — AZG Presentation <span class="badge badge-pri">4 punti</span></div>
+        <div class="item-sub">8701 Ditty Road, Baxter, TN 38544</div>
+        <div class="meet-details">
+          <span class="label">Partecipanti Portobello</span>
+          Dimitrius Coelho Nunes · Sergio Luiz Sachet Filho
+          <span class="label">Con te</span>
+          Giulio Valente
+          <span class="label">Punti da affrontare</span>
+          <ul class="checklist">
+            <li class="info">Assessment generale: organizzazione, budget, prospettive</li>
+            <li>Prova Flex: devono fornirti <strong>misure e rivestimento</strong> → sollecitare</li>
+            <li>Kit guida rossa Low &amp; High + dima chiusura pins: a che punto?</li>
+            <li>~1.200 mt rivestimento rulli (temp + abrasione): fornitura tutto ok?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">—</div>
+      <div class="item-icon cancel">×</div>
+      <div class="item-body">
+        <div class="item-title" style="color: var(--grey-footer)">Stonepeak <span class="badge badge-cancel">Annullata</span></div>
+        <div class="item-sub">Owner in stabilimento 16-19 giugno → non ricevono visitatori. Comunicazione Lea Buckingham, Plant Manager.</div>
+        <div class="meet-details" style="border-left-color: var(--grey-light); background: var(--grey-card)">
+          <span class="label" style="color: var(--grey-footer)">Da tenere a mente per il futuro</span>
+          <ul class="checklist">
+            <li>Cinghie in rettifica vendute ultima volta: come stanno andando?</li>
+            <li>Problema P4.0: gestito bene? Ha lasciato strascichi?</li>
+            <li class="info">Sentiment per nuovo tentativo P4.0 — siamo in gioco o out?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">15:00<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · Radisson Hotel Nashville Airport</div>
+        <div class="item-sub">1112 Airport Center Dr, Nashville, TN 37214</div>
+        <div class="item-meta">1 notte · Vicino a BNA per volo del mattino</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 20 -->
+<div class="day" id="d20">
+  <div class="day-header">
+    <div class="day-num">20</div>
+    <div class="day-info">
+      <div class="dow">Sabato</div>
+      <div class="date">Nashville → New York</div>
+    </div>
+    <span class="day-tag">Day 6</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">08:00<small>CDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-out · Radisson Nashville</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">10:00<small>CDT</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">BNA → JFK <span class="badge badge-conf">DL 4919</span></div>
+        <div class="item-sub">Delta · Nashville → New York JFK · Arrivo 13:30 EDT · Posto 09B</div>
+        <div class="item-meta">Conferma <strong>HBDDSM</strong></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">15:00<small>EDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · The Cloud One Hotel NY-Downtown</div>
+        <div class="item-sub">133 Greenwich St, New York, NY 10006</div>
+        <div class="item-meta">1 notte · Manhattan Downtown</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">PM</div>
+      <div class="item-icon free">○</div>
+      <div class="item-body">
+        <div class="item-title">Pomeriggio/serata libera a NY</div>
+        <div class="item-sub">Tempo libero — recupero jet lag o esplorazione</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 21 -->
+<div class="day" id="d21">
+  <div class="day-header">
+    <div class="day-num">21</div>
+    <div class="day-info">
+      <div class="dow">Domenica</div>
+      <div class="date">NY → Portland (ME)</div>
+    </div>
+    <span class="day-tag">Day 7</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">11:00<small>EDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-out · Cloud One NY</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">AM-PM</div>
+      <div class="item-icon free">○</div>
+      <div class="item-body">
+        <div class="item-title">Giornata libera a New York</div>
+        <div class="item-sub">Tempo da gestire prima del volo serale</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">21:59<small>EDT</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">LGA → PWM <span class="badge badge-conf">DL 5705</span></div>
+        <div class="item-sub">Delta · New York LaGuardia → Portland ME · Arrivo 23:29 · Posto 04B</div>
+        <div class="item-meta">Conferma <strong>JMYYLR</strong> · aeroporto LGA, NON JFK</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">~23:59<small>EDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-in · The Westin Portland Harborview</div>
+        <div class="item-sub">157 High St, Portland, ME 04101</div>
+        <div class="item-meta">2 notti · Per visita Agilext</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 22 -->
+<div class="day" id="d22">
+  <div class="day-header">
+    <div class="day-num">22</div>
+    <div class="day-info">
+      <div class="dow">Lunedì</div>
+      <div class="date">Agilext · Portland ME</div>
+    </div>
+    <span class="day-tag">Day 8</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">TBD</div>
+      <div class="item-icon meet">●</div>
+      <div class="item-body">
+        <div class="item-title">Visita Agilext <span class="badge badge-pri">priorità alta</span></div>
+        <div class="item-sub">Referente <strong>Peter Sacharuk</strong> · <a href="mailto:psacharuk@agilext.com">psacharuk@agilext.com</a></div>
+        <div class="meet-details">
+          <span class="label">Contesto</span>
+          Quotazione in corso per <strong>PU monolithic metal detectable belt</strong> custom:
+          MOQ 3 rotoli da 100m, 1500mm × 3mm spessore, dark blue, gloss×matte. Hai richiesto campione 400×400mm per il cliente finale.
+          Peter sarà nei suoi uffici. Anche Paul Hirschmann di Beltservice potrebbe essere coinvolto.
+          <span class="label">Topic generali</span>
+          <ul class="checklist">
+            <li class="star">Chiudere offerta PU monolitico metal detectable + tempi campione</li>
+            <li>Visita stabilimento: linee produttive estrusione PU</li>
+            <li class="info">Vedi sotto la checklist tecnica completa con i 10 punti da verificare</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-title" id="agilext">
+  Agilext · Checklist Tecnica
+  <span class="sub">Punti da verificare durante la visita</span>
+</h2>
+
+<div class="alert alert-info">
+  <b>10 punti tecnici da verificare</b>
+  Aspetti produttivi, materiali e organizzativi da approfondire durante la visita allo stabilimento Agilext.
+</div>
+
+<div class="tech-list">
+  <div class="head">
+    <div class="t1">Da chiedere ad Agilext</div>
+    <div class="t2">Processo produttivo, materiali, capacità</div>
+  </div>
+  <ol>
+    <li>Come fanno a estrudere con i cavi? Fanno doppia passata?</li>
+    <li>Tipo e sigla materiale <strong>55Sh D</strong> (se disponibile) con scheda caratteristiche</li>
+    <li>Tipo e sigla materiali <strong>Poliestere e Polietere standard</strong> utilizzati, con scheda caratteristiche</li>
+    <li>Hanno stock? Se no, hanno un MOQ?</li>
+    <li>Tempi di consegna</li>
+    <li>Mostrare lo schema della nostra linea produttiva</li>
+    <li>Nel tipo <strong>"centerlug"</strong> hanno una giunta in mezzo al dente: capire perché</li>
+    <li>Quante linee hanno?</li>
+    <li>Quanti rotoli estrudono al mese?</li>
+    <li>È oneroso il cambio formato?</li>
+  </ol>
+</div>
+
+<!-- DAY 23 -->
+<div class="day" id="d23" style="margin-top: 24px">
+  <div class="day-header">
+    <div class="day-num">23</div>
+    <div class="day-info">
+      <div class="dow">Martedì</div>
+      <div class="date">Portland → Roma</div>
+    </div>
+    <span class="day-tag">Day 9</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">11:00<small>EDT</small></div>
+      <div class="item-icon hotel">⌂</div>
+      <div class="item-body">
+        <div class="item-title">Check-out · Westin Portland</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">14:59<small>EDT</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">PWM → JFK <span class="badge badge-conf">DL 5399</span></div>
+        <div class="item-sub">Delta · Portland → New York JFK · Arrivo 16:29 · Posto 07C</div>
+        <div class="item-meta">Conferma <strong>JMYYLR</strong> · Layover JFK 4h41</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">21:10<small>EDT</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">JFK → FCO <span class="badge badge-pri">AZ 611</span></div>
+        <div class="item-sub">ITA Airways · New York JFK → Roma · Terminal 1</div>
+        <div class="item-meta">Conferma <strong>YQAY8R</strong> · Volo notturno</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DAY 24 -->
+<div class="day" id="d24">
+  <div class="day-header">
+    <div class="day-num">24</div>
+    <div class="day-info">
+      <div class="dow">Mercoledì</div>
+      <div class="date">Arrivo a Bologna</div>
+    </div>
+    <span class="day-tag">Day 10</span>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <div class="item-time">11:50<small>CEST</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">Arrivo a Roma FCO · Terminal 3</div>
+        <div class="item-sub">Layover FCO 1h50</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">13:40<small>CEST</small></div>
+      <div class="item-icon flight">✈</div>
+      <div class="item-body">
+        <div class="item-title">FCO → BLQ <span class="badge badge-conf">AZ 1319</span></div>
+        <div class="item-sub">ITA Airways · Roma → Bologna · Terminal 1 · Arrivo 14:45</div>
+        <div class="item-meta">Conferma <strong>YQAY8R</strong></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-time">14:45<small>CEST</small></div>
+      <div class="item-icon free">▣</div>
+      <div class="item-body">
+        <div class="item-title">Arrivo a Bologna</div>
+        <div class="item-sub">Fine viaggio</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-title" id="contatti">
+  Contatti Chiave
+  <span class="sub">Tutti i riferimenti operativi del viaggio</span>
+</h2>
+
+<div class="contact-card">
+  <div class="role">Organizzatore Trip USA</div>
+  <div class="name">Giulio Valente — GV Service Inc.</div>
+  <div class="ref">
+    <a href="mailto:gvalente@gvservice.com">gvalente@gvservice.com</a><br>
+    Cell. <a href="tel:+19175190979"><strong>+1 917-519-0979</strong></a><br>
+    250 Curie Drive, Suite 100, Alpharetta, GA 30005<br>
+    Mailing: 1111 Lincoln Rd, STE 500 (Off. 715), Miami Beach, FL 33139<br>
+    Tel. <a href="tel:+12123438749">212-343-8749</a>
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Logistica / Hotel Booking</div>
+  <div class="name">Ana Paola Silva — GV Service</div>
+  <div class="ref">
+    <a href="mailto:PaolaS@gvservice.com">PaolaS@gvservice.com</a><br>
+    Direct <a href="tel:+17864722451"><strong>786-472-2451</strong></a><br>
+    Tel. 212-343-8749 Ext.205
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Certech USA · 16/06</div>
+  <div class="name">Elena Venturelli</div>
+  <div class="ref">
+    <a href="mailto:elena.venturelli@certechusainc.com">elena.venturelli@certechusainc.com</a><br>
+    <strong>107 Hartmann Commerce Drive, Lebanon, TN 37090</strong><br>
+    Tel. <a href="tel:+16157844501">+1 615 784 4501</a> · <a href="https://certechusainc.com" target="_blank" rel="noopener">certechusainc.com</a><br>
+    Collegamento LB Technology: Mirco Corbelli (<a href="mailto:mirco.corbelli@lb-technology.com">mirco.corbelli@lb-technology.com</a>)
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Florim USA · 17/06 · 15:00</div>
+  <div class="name">Giuseppe Iaco, Giuseppe Zio, Lorenzo Salati, Massimo Debbia</div>
+  <div class="ref">
+    <a href="mailto:giaco@florimusa.com">giaco@florimusa.com</a> · <a href="mailto:gzio@florimusa.com">gzio@florimusa.com</a><br>
+    <a href="mailto:lsalati@florimusa.com">lsalati@florimusa.com</a> · <a href="mailto:mdebbia@florimusa.com">mdebbia@florimusa.com</a><br>
+    300 International Blvd, Clarksville TN 37040
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Landmark / LCUSA · 18/06 · 16:00</div>
+  <div class="name">Sergio Costetti, Simone Cocchi, S. Spallanzani</div>
+  <div class="ref">
+    <a href="mailto:s.costetti@lcusa.com">s.costetti@lcusa.com</a> · <a href="mailto:s.cocchi@lcusa.com">s.cocchi@lcusa.com</a><br>
+    <a href="mailto:s.spallanzani@lcusa.com">s.spallanzani@lcusa.com</a><br>
+    1427 N Main St, Mt. Pleasant, TN 38474
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Portobello · 19/06 · 10:00</div>
+  <div class="name">Dimitrius Coelho Nunes, Sergio Luiz Sachet Filho</div>
+  <div class="ref">
+    <a href="mailto:dimitrius.nunes@portobelloamerica.com">dimitrius.nunes@portobelloamerica.com</a><br>
+    <a href="mailto:sergio.filho@portobelloamerica.com">sergio.filho@portobelloamerica.com</a><br>
+    8701 Ditty Road, Baxter, TN 38544
+  </div>
+</div>
+
+<div class="contact-card cancelled">
+  <div class="role">Stonepeak · Visita Cancellata</div>
+  <div class="name">Lea Buckingham (Plant Manager), Manuele Zobbi</div>
+  <div class="ref">
+    <a href="mailto:lbuckingham@stonepeakceramics.com">lbuckingham@stonepeakceramics.com</a><br>
+    <a href="mailto:mzobbi@stonepeakceramics.com">mzobbi@stonepeakceramics.com</a><br>
+    Cell. +1 931 787-8433<br>
+    238 Porcelain Tile Dr., Crossville, TN 38555
+  </div>
+</div>
+
+<div class="contact-card">
+  <div class="role">Agilext · 22/06 · Portland ME</div>
+  <div class="name">Peter Sacharuk</div>
+  <div class="ref">
+    <a href="mailto:psacharuk@agilext.com">psacharuk@agilext.com</a><br>
+    Back office: <a href="mailto:rhajj@agilext.com">rhajj@agilext.com</a> (Roma Hajj)<br>
+    Beltservice: <a href="mailto:PHirschmann@beltservice.com">PHirschmann@beltservice.com</a> (Paul Hirschmann)<br>
+    Topic: PU monolithic metal detectable belt · MOQ 3 rotoli · campione 400×400 richiesto
+  </div>
+</div>
+
+<h2 class="section-title">
+  Da Fare Prima Di Partire
+  <span class="sub">Action items prioritari</span>
+</h2>
+
+<div class="pretrip">
+  <ul class="checklist">
+    <li class="warn">Confermare con Elena Venturelli l'orario incontro Certech USA del 16/06 (indirizzo confermato: 107 Hartmann Commerce Drive)</li>
+    <li class="warn">Confermare con Giulio orario Dal Tile Dickson del 18/06 mattina</li>
+    <li>Stampare/salvare offline questo documento per accesso senza rete</li>
+    <li>Caricare codici di conferma in app: ITA (YQAY8R), Delta (H7FAWT, HBDDSM, JMYYLR), Sixt (9735178038)</li>
+    <li class="info">Portare campioni/cataloghi per Florim (Flex 360 Neroverdi), Landmark (P4.0, dima pins), Portobello (kit guida rossa)</li>
+    <li class="info">Stampare schema della linea produttiva da mostrare ad Agilext</li>
+  </ul>
+</div>
+
+</div>
+
+<footer>
+  <div class="f-title">A Zeta Gomma S.p.A.</div>
+  <div class="f-sub">Via Radici in Piano 449/1 · 41049 Sassuolo (MO) · Italia</div>
+  <div class="f-meta">Trip USA · 15 — 24 giugno 2026 · Ubaldo Torricelli</div>
+</footer>
+
+<script>
+  const dayIds = ['d15','d16','d17','d18','d19','d20','d21','d22','d23','d24'];
+  const navLinks = document.querySelectorAll('.nav-strip a');
+  function highlightCurrent() {
+    let current = '';
+    dayIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top < 200) current = id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlightCurrent, { passive: true });
+  highlightCurrent();
+</script>
+
+</body>
+</html>
